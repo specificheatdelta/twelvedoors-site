@@ -8,7 +8,7 @@ The studio website for Twelve Doors Interactive: plain HTML and CSS, no build st
 | `/farmoff/` | FarmOff! game page: trailer, features, screenshots, support email |
 | `/farmoff/privacy/` | FarmOff! privacy policy (the URL for Google Play and the in-game Privacy button) |
 | `/farmoff/online.json` | The FarmOff! online off switch (see the game's Docs/OnlineSwitch.md) |
-| `/cannonhop/` | Cannon Hop game page (coming soon to Google Play and the App Store): features, screenshots, support email. When it launches, swap the two `button soon` spans for store links, as FarmOff! did |
+| `/cannonhop/` | Cannon Hop game page (out now on Google Play and the App Store): store links, features, screenshots, support email |
 | `/cannonhop/privacy/` | Cannon Hop privacy policy |
 | `/privacy/` | Website privacy note |
 | `/404.html` | "This door leads nowhere" |
