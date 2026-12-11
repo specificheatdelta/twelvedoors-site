@@ -1,4 +1,5 @@
-/* Twelve Doors Interactive. Colours come from the logo: Mughal sandstone, the Ravi's teal, and gold. */
+/* Twelve Doors Interactive. Colours come from the logo: Mughal sandstone, the Ravi's teal, and gold.
+   The site is always dark (deep teal), whatever the device's light or dark setting. */
 
 :root {
   --cream: #f7efdf;
@@ -11,39 +12,21 @@
   --teal-soft: #4fb3b8;
   --gold: #d9a23a;
   --deep: #16302f;
-  --line: rgba(43, 33, 24, 0.12);
-  --shadow: 0 10px 30px rgba(43, 33, 24, 0.12);
 
-  --bg: var(--cream);
-  --surface: var(--paper);
-  --text: var(--ink);
-  --muted: var(--ink-soft);
-  --accent: var(--sand);
-  --link: var(--teal);
+  --bg: #102423;
+  --surface: #16302f;
+  --text: #f7efdf;
+  --muted: #c9bba6;
+  --accent: var(--sand-soft);
+  --link: var(--teal-soft);
+  --line: rgba(247, 239, 223, 0.14);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
 
   --display: "Century Gothic", "Avenir Next", "Avenir", "Futura", "Trebuchet MS", system-ui, sans-serif;
   --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --wrap: 1120px;
   --radius: 18px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #102423;
-    --surface: #16302f;
-    --text: #f7efdf;
-    --muted: #c9bba6;
-    --accent: var(--sand-soft);
-    --link: var(--teal-soft);
-    --line: rgba(247, 239, 223, 0.14);
-    --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-  }
-  .logo-light { display: none; }
-  .logo-dark { display: block; }
-}
-
-@media (prefers-color-scheme: light) {
-  .logo-dark { display: none; }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -129,10 +112,10 @@ h3 { font-size: 1.3rem; }
   inset: 0;
   background-image: url("../img/jali.svg");
   background-size: 96px 96px;
-  opacity: 0.07;
+  opacity: 0.1;
+  filter: invert(1);
   pointer-events: none;
 }
-@media (prefers-color-scheme: dark) { .hero::before { opacity: 0.1; filter: invert(1); } }
 
 .hero .wrap {
   position: relative;
